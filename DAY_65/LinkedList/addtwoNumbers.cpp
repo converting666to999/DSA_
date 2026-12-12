@@ -94,7 +94,7 @@ public:
             }
 
             sum += crr; 
-            crr = sum / 10; 
+            crr = sum / 10;  
             ListNode* newNode = new ListNode(sum % 10); 
             temp -> next = newNode; 
             temp = newNode; 
