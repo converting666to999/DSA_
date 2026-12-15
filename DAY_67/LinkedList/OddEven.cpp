@@ -42,12 +42,12 @@ public:
                 temp = temp -> next -> next;
             }
             if(temp) cont.push_back(temp -> val); 
-            temp = head; 
+            temp = head;
+            int i = 0;  
 
-            while(temp){
-                temp -> val = cont.front(); 
-                cont.erase(cont.begin()); 
-
+            while(temp){    
+                temp -> val = cont[i];
+                i++;
                 temp = temp -> next;
             }
 
